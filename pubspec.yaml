@@ -1,0 +1,114 @@
+name: ym_live_stream
+description: "一款开源的跨平台多平台直播聚合客户端，支持哔哩哔哩、斗鱼、抖音、虎牙、快手。"
+
+
+publish_to: 'none' 
+
+
+
+
+
+
+
+
+
+
+
+
+
+version: 0.3.0-beta
+
+environment:
+  sdk: ^3.12.2
+
+
+
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  
+  
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_video: ^1.0.7
+  
+  go_router: ^14.6.2
+  remixicon: ^4.9.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_smart_dialog: ^5.1.1
+  permission_handler: 11.3.1
+  device_info_plus: ^13.2.0
+  path_provider: ^2.1.6
+  file_picker: ^12.0.0
+  web_socket_channel: ^3.0.3
+  brotli: ^0.6.0
+  crypto: ^3.0.7
+  
+  dart_sm: ^0.1.5
+  archive: ^4.3.0
+  protobuf: ^6.1.0
+  
+  fixnum: ^1.1.1
+  
+  window_manager: ^0.4.3
+  
+  qr_flutter: ^4.1.0
+  
+  wakelock_plus: ^1.2.8
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  
+  
+  flutter_launcher_icons: ^0.14.4
+
+  
+  
+  
+  
+  
+  flutter_lints: ^6.0.0
+
+
+
+
+flutter_launcher_icons:
+  image_path: "assets/icon/ymlive_logo.png"
+
+  android: true
+  adaptive_icon_background: "#F5F3F8"
+  adaptive_icon_foreground: "assets/icon/ymlive_logo.png"
+  adaptive_icon_foreground_inset: 16
+  min_sdk_android: 21
+
+  windows:
+    generate: true
+    image_path: "assets/icon/ymlive_logo.png"
+    icon_size: 256
+
+  macos:
+    generate: true
+    image_path: "assets/icon/ymlive_logo.png"
+  ios: false
+
+
+flutter:
+
+  
+  
+  
+  uses-material-design: true
+
+  assets:
+    - assets/background/
+    - assets/icon/
+
